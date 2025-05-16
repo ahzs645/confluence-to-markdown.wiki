@@ -1,4 +1,4 @@
->[!NOTE] > URL (Use Internet Explorer)
+>[!NOTE] URL (Use Internet Explorer)
 
 >[!CAUTION] Warning Example
 > If the primary care provider or NP are not listed, create a ticket on ServiceNow for the IMIT Service Desk requesting that the provider be added to the MOIS Master Provider List. Confirm accurate spelling of provider name by utilizing provider look-up function on College of Physicians and Surgeon’s website or BCPNM for NPs.
