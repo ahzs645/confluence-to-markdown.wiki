@@ -12,3 +12,10 @@
 
 > [!CAUTION]
 > Negative potential consequences of an action.
+
+<details>
+<summary>💡 TIP</summary>
+
+Optional information to help a user be more successful.
+
+</details>
